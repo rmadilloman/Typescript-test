@@ -1,0 +1,17 @@
+{
+  "name": "npm-typescript",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node js/app.js"
+  },
+  "keywords": [],
+  "author": "Armadillo Man",
+  "license": "ISC",
+  "description": "Hi! I am testing TypeScript",
+
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
